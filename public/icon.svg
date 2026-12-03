@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="VeloShift Icon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+    <linearGradient id="shift" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded app tile -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+
+  <!-- Outer stylized virtual cog ring (12 teeth) -->
+  <g transform="translate(256 256)" fill="none" stroke="url(#accent)" stroke-width="18" stroke-linecap="round">
+    <circle r="154" stroke-opacity="0.28" />
+    <circle r="154" stroke-dasharray="28 52.6" stroke-dashoffset="14" />
+    <circle r="118" stroke-width="6" stroke-opacity="0.45" />
+  </g>
+
+  <!-- Shift chevron V monogram -->
+  <path
+    d="M148 186 L242 356 L270 356 L364 186 L312 186 L256 292 L200 186 Z"
+    fill="url(#accent)"
+  />
+
+  <!-- Virtual shift up/down indicators -->
+  <path d="M256 116 L296 164 L216 164 Z" fill="url(#shift)" />
+  <circle cx="256" cy="390" r="14" fill="url(#shift)" />
+</svg>
