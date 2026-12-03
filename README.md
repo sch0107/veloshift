@@ -6,6 +6,9 @@
 Built for **Wahoo KICKR CORE 2** · **Zwift Click (v1 / v2) & Zwift Cog v2** · **Garmin Edge** hybrid workflows.  
 专为 **Wahoo KICKR CORE 2** · **Zwift Click (v1 / v2) & Zwift Cog v2** · **Garmin Edge** 混合工作流打造。
 
+**Live App (GitHub Pages HTTPS):** [https://sch0107.github.io/veloshift/](https://sch0107.github.io/veloshift/)  
+**在线体验（GitHub Pages HTTPS）：** [https://sch0107.github.io/veloshift/](https://sch0107.github.io/veloshift/)
+
 > **Static Web Bluetooth PWA** — Zero backend, zero native installer. Deployable directly to **GitHub Pages (HTTPS)**, since Web Bluetooth requires a Secure Context (**HTTPS** or **`localhost`**) in Chrome, Edge, and Bluefy (iOS).  
 > **纯静态 Web Bluetooth PWA** — 无需后端、无需安装客户端，可直接部署至 **GitHub Pages（HTTPS）**（Chrome、Edge 与 iOS Bluefy 均要求 Web Bluetooth 运行在 **HTTPS** 或 **`localhost`** 安全上下文中）。
 
