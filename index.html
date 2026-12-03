@@ -17,9 +17,9 @@
       content="black-translucent"
     />
     <meta name="apple-mobile-web-app-title" content="VeloShift" />
-    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
-    <link rel="apple-touch-icon" href="/icon.svg" />
-    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./icon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
     <title>VeloShift — Standalone Virtual Shifting &amp; ERG Controller</title>
     <style>
       html,
@@ -36,14 +36,5 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
-    <script>
-      if ('serviceWorker' in navigator && window.isSecureContext) {
-        window.addEventListener('load', function () {
-          navigator.serviceWorker.register('/sw.js').catch(function () {
-            // Ignore registration failures in restricted environments
-          });
-        });
-      }
-    </script>
   </body>
 </html>

@@ -23,3 +23,13 @@ if (rootEl) {
     </StrictMode>,
   );
 }
+
+if ('serviceWorker' in navigator && window.isSecureContext) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker
+      .register(`${import.meta.env.BASE_URL}sw.js`)
+      .catch(() => {
+        // Ignore registration failures in restricted environments
+      });
+  });
+}

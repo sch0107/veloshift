@@ -2,8 +2,8 @@
   "name": "VeloShift — Smart Trainer & Virtual Shifting Controller",
   "short_name": "VeloShift",
   "description": "Standalone Web Bluetooth PWA controller for Wahoo KICKR CORE 2, Zwift Click (v1/v2) & Cog v2, and Garmin Edge hybrid workflows — no subscription required.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#0b1120",
@@ -11,7 +11,7 @@
   "categories": ["fitness", "sports", "utilities"],
   "icons": [
     {
-      "src": "/icon.svg",
+      "src": "./icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
